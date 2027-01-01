@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "tornado",
+  "version": "${version}",
+  "name": "Tornado Hunters",
+  "description": "Торнадо, машины и улучшения",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "ru.tornado.TornadoMod"
+    ],
+    "client": [
+      "ru.tornado.client.TornadoClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

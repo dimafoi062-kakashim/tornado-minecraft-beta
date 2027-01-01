@@ -1,0 +1,8 @@
+{
+  "item.tornado.coin": "Монета",
+  "item.tornado.detector": "Обнаружитель торнадо",
+  "item.tornado.pickup_key": "Ключ от пикапа",
+  "block.tornado.terminal": "Торговый терминал",
+  "block.tornado.garage": "Гаражный стол",
+  "entity.tornado.pickup": "Старый пикап"
+}

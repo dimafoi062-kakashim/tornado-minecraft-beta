@@ -1,0 +1,8 @@
+{
+  "item.tornado.coin": "Coin",
+  "item.tornado.detector": "Tornado Detector",
+  "item.tornado.pickup_key": "Pickup Key",
+  "block.tornado.terminal": "Shop Terminal",
+  "block.tornado.garage": "Garage Table",
+  "entity.tornado.pickup": "Old Pickup"
+}
