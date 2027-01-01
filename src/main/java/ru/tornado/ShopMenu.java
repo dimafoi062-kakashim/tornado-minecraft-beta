@@ -48,9 +48,7 @@ public class ShopMenu extends ChestMenu {
 			return;
 		}
 		ItemStack key = new ItemStack(Content.PICKUP_KEY);
-		if (!player.getInventory().add(key)) {
-			player.drop(key, false);
-		}
+		Coins.hand(player, key);
 		player.sendSystemMessage(Component.literal("Пикап куплен! Нажми ПКМ ключом по земле"));
 	}
 
