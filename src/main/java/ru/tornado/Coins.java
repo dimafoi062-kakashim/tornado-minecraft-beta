@@ -1,5 +1,6 @@
 package ru.tornado;
 
+import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 
@@ -8,9 +9,14 @@ public final class Coins {
 		while (amount > 0) {
 			ItemStack stack = new ItemStack(Content.COIN, Math.min(amount, 64));
 			amount -= stack.getCount();
-			if (!player.getInventory().add(stack)) {
-				player.drop(stack, false);
-			}
+			hand(player, stack);
+		}
+	}
+
+	/** Кладёт предмет в инвентарь, а то, что не поместилось, оставляет у ног игрока. */
+	public static void hand(Player player, ItemStack stack) {
+		if (!player.getInventory().add(stack)) {
+			player.level().addFreshEntity(new ItemEntity(player.level(), player.getX(), player.getY(), player.getZ(), stack));
 		}
 	}
 
